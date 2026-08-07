@@ -1,0 +1,134 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "menu.h"
+#define APSTUDIO_HIDDEN_SYMBOLS
+#include "windows.h"
+#undef APSTUDIO_HIDDEN_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Russian resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_RUS)
+#ifdef _WIN32
+LANGUAGE LANG_RUSSIAN, SUBLANG_DEFAULT
+#pragma code_page(65001)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+MAINMENU MENU DISCARDABLE 
+BEGIN
+    POPUP "&Файл"
+    BEGIN
+        MENUITEM "&Открыть\tF2",                   IDM_CHOOSE
+        MENUITEM "&Выход\tF3",                   IDM_EXIT
+    END
+    POPUP "&Помощь"
+    BEGIN
+        MENUITEM "&Помощь",                    IDM_HELP
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+MAINMENU ACCELERATORS MOVEABLE PURE 
+BEGIN
+    VK_F2,          IDM_CHOOSE,             VIRTKEY 
+    VK_F3,          IDM_EXIT,               VIRTKEY 
+    VK_F1,          IDM_HELP,               VIRTKEY 
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+DBWEATHER DIALOG DISCARDABLE  18, 18, 250, 250
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Параметры обработки"
+FONT 9, "Segoe UI"
+BEGIN
+    GROUPBOX        "Погодные данные: дата съемки 1",ID_GROUPBOX1,10,5,230,70
+    LTEXT           "Температура, C",ID_STATIC2,20,20,100,10
+    LTEXT           "Давление, мм рт. ст.",ID_STATIC3,20,38,120,10
+    LTEXT           "Влажность, %",ID_STATIC4,20,56,100,10
+    EDITTEXT        ID_EB1,150,18,70,12
+    EDITTEXT        ID_EB2,150,36,70,12
+    EDITTEXT        ID_EB3,150,54,70,12
+    GROUPBOX        "Погодные данные: дата съемки 2",ID_GROUPBOX2,10,80,230,70
+    LTEXT           "Температура, C",ID_STATIC6,20,95,100,10
+    LTEXT           "Давление, мм рт. ст.",ID_STATIC7,20,113,120,10
+    LTEXT           "Влажность, %",ID_STATIC8,20,131,100,10
+    EDITTEXT        ID_EB5,150,93,70,12
+    EDITTEXT        ID_EB6,150,111,70,12
+    EDITTEXT        ID_EB7,150,129,70,12
+    GROUPBOX        "Параметры съемки (для обоих файлов)",ID_GROUPBOX3,10,155,230,40
+    LTEXT           "Угол обзора",ID_STATIC5,20,170,100,10
+    EDITTEXT        ID_EB4,150,168,70,12
+    DEFPUSHBUTTON   "Старт",ID_START,25,200,50,14
+    PUSHBUTTON      "Очистить",ID_CLEAR,85,200,60,14
+    PUSHBUTTON      "Назад к файлам",ID_BACK,150,200,80,14
+    CONTROL         "",ID_STATIC1,"msctls_progress32",WS_BORDER | WS_VISIBLE,10,220,230,15
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""menu.h""\r\n"
+    "#define APSTUDIO_HIDDEN_SYMBOLS\r\n"
+    "#include ""windows.h""\r\n"
+    "#undef APSTUDIO_HIDDEN_SYMBOLS\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+#endif    // Russian resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
